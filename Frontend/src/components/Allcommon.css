@@ -1,0 +1,158 @@
+@media (max-width: 640px){
+    .left-lnk ul li {
+        border: none;
+        padding: 5px 0;
+        text-align: center;
+        }
+    .left-lnk ul li a {
+        color: #333;
+        font-size: 17px;
+        padding: 10px 5px 10px 5px;
+        /* margin-right: 26px; */
+    }
+    
+    .fa-exchange-alt:before {
+        content: "\f362";
+        left: 0;
+        top: 0;
+        position: absolute;
+    }
+    
+    .swap-icon{
+        width: 50px !important;
+        height: 50px;
+        background: none;
+        border: none;
+        margin: 15px auto 15px auto;
+        display: block;
+        position: relative;	
+    }
+    
+    a.sig-orange{
+        display: block;
+        text-align: center;
+        margin: 15px 0 0 0;
+       cursor: pointer;
+    }
+    
+    .exchange{
+      padding-bottom: 8vh !important;
+    }
+    
+    .unlock{
+        display: block;
+        text-align: center;	
+    }
+    
+    .unlock h4{
+        font-size: 26px;
+        padding: 0;
+        border: none;
+        line-height: 1.5;
+    }
+    
+    
+    .sig-orange{
+        padding: 15px 20px;
+        display: inline-block;
+        margin: 0 0 28px 0;
+    }
+    
+    .navbar-expand-lg .navbar-nav .nav-link{
+       padding-left:0px;
+    }
+    button.nav-link.sign-btn {
+        padding: 10px!important;
+    }
+    .cryp-two-abt h2{
+        padding: 0 0 14px 0;
+        font-size: 28px;
+    }
+    
+    .btn-buy-abt{
+      padding-bottom:0;
+    }
+    
+    .cryp-t .card{
+      margin:0 0 20px 0;
+    }
+    
+    .pt-5{
+     padding:0;
+    }
+    
+    .abt{
+         padding: 4vh 0;
+    }
+    
+    .benefit-label, .profit-value{
+    font-size:14px;
+    }
+    
+    img.profit-iconrfl {
+        height: 16px;
+        margin-left: 10px;
+        width: 16px;
+    }
+    
+    div#exch {
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        padding: 20px;
+        margin: 10px;
+        max-width: 380px!important;
+    }
+    /* code by amit 22-1-25 */
+    
+    .container.my-4 {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+    button.btn.btn-warning {
+        border: none;
+        width: 88%;
+        border: none;
+        padding: 10px;
+        border-radius: 0px;
+        font-size: 14px;
+        color: #fff;
+    }
+    button.btn.btn-danger {
+        border: none;
+        width: 88%;
+        border: none;
+        padding: 10px;
+        border-radius: 0px;
+        font-size: 14px;
+        color: #fff;
+    }
+    .bnk-detail { 
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; /* Smooth scrolling on mobile */
+      }
+      .d-flex.justify-content-between.mb-3 {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch; 
+      }
+      .nav-item.dropdown .dropdown-menu {
+        display: none;
+        margin-top: 0; 
+      }
+      
+      .nav-item.dropdown:focus-within .dropdown-menu {
+        display: block; 
+      }
+
+
+      
+    }
+
+    @media (max-width: 767px){
+    .nav-item.dropdown .dropdown-menu{ border-top:0;}
+        .rapid-sec {
+            text-align: center;
+        }
+        .cryp-t h2 {
+            text-align: center;
+        }
+    }

@@ -1,0 +1,222 @@
+
+.sup-fm-part{
+	background:#27193D;
+	padding:40px 20px;
+}
+
+.c-title{
+	font-weight: 300;
+    padding: 0 0 40px 0;
+    color: #fff;
+}
+
+.red{
+	color:#f00;
+}
+
+.sup-fm-part .form-group{
+	margin-bottom:15px;
+}
+
+#sprt .form-group label{
+	font-size:12px;
+	color:#ccc;
+	padding: 0 0 5px 0;
+}
+#hwrks .form-group label{
+	font-size:12px;
+	color:#ccc;
+	padding: 0 0 5px 0;
+}
+.sup-fm-part label{
+	display:block;
+}
+
+.sup-fm-part .form-control-file{
+	background: transparent;
+    color: #fff;
+    font-size: 12px;
+}
+
+.sup-fm-part .form-control{
+	font-size:12px;
+}
+
+.cont-p h5{
+	font-size:17px;
+	padding:0 0 20px 0;
+	font-weight:300;
+	color:#ccc;
+}
+
+.cont-p h5 strong{
+	display:block;
+}
+
+.accordion-item {
+    background-color: #27193D;
+    border: 1px solid rgba(0, 0, 0, .125);
+    color: #ccc;
+}
+
+.accordion h4{
+	font-size:21px;
+	font-weight:300;
+	color:#fff;
+	padding-bottom:15px;
+}
+
+.term-page h3{
+	font-size:20px;
+	font-weight:300;
+	padding:0 0 20px 0;
+	color:#fff;
+}
+
+.term-page p{
+	padding-bottom:25px;
+	font-size:13px;
+	font-weight:300;
+	line-height:20px;
+}
+
+.exchange-new {
+    padding-bottom: 10vh;
+}
+
+.exchange-new h1 {
+    font-size: 40px;
+    font-weight: 300;
+    color: #fff;
+    padding: 8vh 0 0 0;
+}
+
+
+.sup-fm-part-new {
+    background: #27193D;
+    padding: 40px 20px;
+}
+
+.id-fm{
+	margin-bottom:40px;
+	border:solid 1px #ccc;
+	padding:30px 15px;
+	border-radius:5px;
+}
+.id-fm .c-title{
+	padding-bottom:12px;
+}
+/* 
+.tb-part table{
+	color:#fff;
+} */
+
+.mytble th {
+    padding: 12px!important;
+    text-align: center!important;
+    font-size: 14px;
+}
+.mytble td {
+    padding: 10px!important;
+    font-size: 16px;
+    text-align: center!important;
+}
+
+.table-dark {
+    --bs-table-color: #fff;
+    --bs-table-bg: #27193d!important;
+}
+ span.redd {
+    color: red;
+}
+ul.fq-menu a {
+    color: #fff;
+    font-size: 14px;
+}
+
+.down-box{
+	display: flex;
+justify-content: space-between;
+font-size: 14px;
+}
+
+.down-box li a {
+font-size: 17px;
+color: #fff;
+text-decoration: underline;
+font-weight: 400;
+}
+
+.down-box li {
+width: 33.3%;
+padding:30px 20px;
+}
+
+.down-box li p{
+padding:10px 0 0 0;
+}
+
+.down-box li:hover{
+background:#7611F7;
+}
+
+h3.d-hd{
+font-size:24px;
+color: #ccc;
+}
+
+.down-box li span{
+display:block;
+padding-bottom:10px;
+}
+ul.fq-menu li a {
+    text-decoration: underline;
+}
+.sup-fm-partt input.form-control {
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.sup-fm-partt textarea.form-control{
+	height:150px;
+}
+
+.sup-fm-partt input#attachment {
+    display: block;
+    color: #ccc;
+}
+
+.sup-fm-partt .p-2{
+	font-size:11px;
+}
+
+.sup-fm-part .btn{
+    padding: 1rem 5rem;
+    margin: 20px 0 0 0;
+}
+
+@media (max-width: 640px){
+	.accordion-body {
+		width: 100%; /* or set a specific width */
+		overflow: hidden;
+	  }
+	  
+	  .fq-menu {
+		max-width: 100%; /* Ensure the list doesn't overflow */
+	  }
+	.down-box li {
+		width: 100%;
+	}
+/* Add this to your CSS file (5pagescommon.css) */
+.table-responsive {
+	-webkit-overflow-scrolling: touch; /* For smooth scrolling on iOS */
+	overflow-x: auto; /* Make sure the horizontal scroll is enabled */
+	-ms-overflow-style: scrollbar; /* For Internet Explorer 10+ */
+  }
+  
+  .table {
+	min-width: 1000px; /* You can adjust this value based on the number of columns */
+  }
+  
+
+}

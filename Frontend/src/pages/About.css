@@ -1,0 +1,63 @@
+
+.abt {
+    font-size: 40px;
+    font-weight: 300!important;
+    color: #fff;
+    padding: 8vh 0;
+}
+h2.sec-title-abt {
+    font-size: 40px!important;
+    padding-bottom: 25px;
+    line-height: 1.1;
+    color: #fff!important;
+    font-weight: 300;
+    text-align: center;
+}
+.card img {
+    width: 150px;
+    margin: auto;
+}
+.card-body{
+	text-align: center;
+	padding: 20px;
+}
+.cryp-t .card {
+  background-color: #65558F!important;
+  background-clip: border-box;
+  padding: 30px;
+  border-radius: 0px;
+}
+.cryp-two-abt {
+    text-align: center;
+}
+.cryp-two-abt h2 {
+    padding-left: 250px;
+    padding-right: 250px;
+}
+.btn-buy-abt button {
+    background: #FFf;
+    color: #000;
+    padding: 20px 55px;
+    border-radius: 50px;
+    border: navajowhite;
+    font-size: 17px;
+	font-weight: 700;
+}
+.btn-buy-abt{
+	padding: 40px 0px;
+}
+
+
+/*deepak css end*/
+@media (min-width: 450px) and (max-width: 620px) {
+    .cryp-two-abt h2 {
+        padding-left: 0px; 
+       padding-right: 0px; 
+    }
+}
+@media (min-width: 320px) and (max-width: 1000px) {
+    .cryp-two-abt h2 {
+        padding-left: 0px; 
+       padding-right: 0px; 
+    }
+}

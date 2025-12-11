@@ -1,0 +1,381 @@
+.dashboard-buy {
+    max-width: 600px;
+    width: 100%;
+   
+}
+
+.dashboard-title {
+    text-align: center;
+    color: #fff; /* White text */
+    margin-bottom: 20px;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+.dashboard-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs */
+}
+
+.swap-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #444; /* Subtle border */
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #2a2a2a; /* Darker background for inputs */
+}
+
+#exch .swap-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #444; /* Subtle border */
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #333333!important; /* Darker background for inputs */
+}
+.amountInput,
+.convertedAmount {
+    flex: 1;
+    background-color: #333; /* Dark input field */
+    color: #fff; /* White text */
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    margin-left: 10px;
+}
+
+input::placeholder {
+    color: #bbb; /* Light placeholder text */
+}
+
+.confirm-button {
+    padding: 15px 0px;
+    color: #333; /* White text */
+    font-size: 17px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+   
+    background-color: #fff; /* Blue button */
+    transition: background-color 0.3s;
+}
+
+.confirm-button:hover {
+    background-color: #004494; /* Darker blue on hover */
+}
+
+.cryptoSelect,
+.countryCurrency {
+    background-color: #333; /* Dark dropdown */
+    color: #fff; /* White text */
+}
+
+.cryptoSelect .select2-selection,
+.countryCurrency .select2-selection {
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.cryptoSelect .select2-selection__rendered,
+.countryCurrency .select2-selection__rendered {
+    display: flex;
+    align-items: center;
+}
+
+.cryptoSelect .select2-selection__rendered img,
+.countryCurrency .select2-selection__rendered img {
+    margin-right: 5px;
+}
+
+  /* :start */
+  
+  .sel-c .dropdown-menu li{
+    min-width: 96px;
+    padding: 12px 15px;}
+
+.cpt-f-w{
+	margin-bottom: 10px;
+	padding:0 6px 0 0;
+	display:flex;
+	justify-content: space-between;
+	border:solid 1px #ccc;
+	background:#f5f5f5;
+	flex-wrap:wrap;
+	border-radius:5px;
+}
+
+.cpt-f-w .c-inpt{
+	background:#0000;
+	border:none;
+	color:#000;
+	padding:15px 10px;
+    margin: 5px 0; /* Add vertical spacing */
+    width: 50%;
+}
+.cpt-f-w .c-inpt:focus{
+	border:none;
+	outline:none;
+}
+
+.cpt-wrap{
+	max-width:400px;
+	width:100%;
+	padding-top: 15px;
+}
+
+.crypto-icon {
+    height: 1em;
+    vertical-align: baseline;
+    margin-bottom: -0.1em;
+}
+
+.sik-dropdown {
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    max-width: 300px; /* Adjust as needed */
+  }
+  
+  /* Style the select */
+  /* .sik-dropdown select {
+    appearance: none; 
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #f5f5f5; 
+    color: #000; 
+    border-left: 1px solid #ccc; 
+    border-top: none; 
+    border-right: none; 
+    border-bottom: none; 
+    padding: 15px 15px;
+    font-size: 16px;
+    line-height: 1.5;
+    width: 100%;
+    cursor: pointer;
+  } */
+  
+  .sik-dropdown select {
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    background-color: #f5f5f5;
+    border: none;
+    border-left: 1px solid #ccc;
+    color: #000;
+    cursor: pointer;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 23px 15px;
+    width: 100%;
+    min-width: 96px;
+}
+  
+  /* Add a dropdown arrow */
+  .sik-dropdown select::after {
+    content: '';
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    border-width: 6px 6px 0;
+    border-style: solid;
+    border-color: #fff transparent transparent;
+    pointer-events: none;
+  }
+  
+  /* Hover and focus states */
+  .sik-dropdown select:hover,
+  .sik-dropdown select:focus {
+    border-color: #ccc;
+    outline: none;
+  }
+  
+  /* Option styling */
+  .sik-dropdown select option {
+    background-color: #343a40; /* Dropdown option background */
+    color: #fff; /* Dropdown option text color */
+  }
+
+
+.p-2 {
+    padding: 0 0 6px 0;
+}
+
+input.fm-cntl{
+ 	border:solid 1px #ccc;
+	background:#f5f5f5;
+	border-radius:5px;
+	padding:18px 10px;
+	display:block;
+	width:100%;
+    outline: none;
+}
+
+.fm-wrp{
+	padding:10px 0;
+}
+
+.fm-wrp label{
+	font-size:14px;
+	font-weight:400;
+}
+
+.conti{
+	width: 100%;
+    padding: 10px 0;
+	text-transform:uppercase;
+}
+
+.by-sl .tablinks{
+    background: none;
+    border: none;
+    font-size: 15px;
+    font-weight: 400;
+    padding: 12px 18px;
+    width: 50%;
+}
+
+.by-sl .tablinks:hover{
+	color:#337ab7;
+}
+
+.by-sl {
+    border: 1px solid #c5e9e5;
+    margin: 0 0 30px;
+    border-radius: 5px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+button.tablinks.active {
+    color: red;
+    background: #f5f5f5;
+}  
+
+.inn-tb {
+    max-width: 700px;
+    width: 100%;
+}
+
+.cnt-part{
+	border-top:solid 1px #ccc;
+	
+	margin-top:40px;
+	padding:40px 0 0 0;
+}
+
+.cnt-part h5{
+	font-size:16px;
+	font-weight:400;
+	padding:15px;
+}
+
+.cnt-part ul{
+	margin-bottom:5px;
+}
+
+/* .cnt-part ul li{
+	padding:0 0 10px 30px;
+	font-size:13px;
+	color:#333;
+	font-weight:300;
+	list-style: circle inside;
+} */
+.cnt-part ul li{
+color: #333;
+font-size: 13px;
+font-weight: 300;
+list-style: circle outside;
+padding: 0 0 10px 0;
+margin: 0 0 0 32px;
+}
+
+.css-b62m3t-container {
+    position: relative;
+    box-sizing: border-box;
+    padding-top: 6px;
+    border: none;
+}
+.sel-c {
+    margin-top: 2px;
+}
+/* .sik-dropdown::after {
+    content: "▼"; 
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    pointer-events: none;
+    font-size: 12px; 
+    color: #333; 
+  } */
+  label.fm-wrplbl {
+    padding-bottom: 13px;
+}
+
+/* frontcode  */
+.frntSell {
+    max-width: 650px;
+    width: 100%;
+    background-color: #effbf8;
+    /* margin-left: 250px; */
+    margin-bottom: 30px;
+    border-radius: 4px;
+    padding-top: 5px;
+
+}
+.frntSell div#dashbord-sell {
+    /* padding-left: 176px; */
+    margin-left: 65px;
+    margin-top: 35px;
+}
+.frntSell .cnt-part {
+    padding-bottom: 18px;
+}
+.frntSell .pk p{
+color: #000!important;
+}
+label.form-label.Activate {
+    margin-top: 3px;
+    padding-right: 15px;
+}
+/* mobile */
+
+@media (min-width: 369px) and (max-width: 700px) {
+    .frntSell {
+        max-width: 650px;
+        width: 100%;
+        background-color: #effbf8;
+        margin-left: 0px;
+        margin-bottom: 30px;
+        border-radius: 4px;
+        padding-top: 5px;
+    }
+    .frntSell .cpt-f-w {
+        margin-right: 124px;
+    }
+    .frntSell input.fm-cntl {
+        width: 65%;
+    }
+    .frntSell .conti {
+        width: 65%;
+    }
+    .frntSell.cnt-part ul li {
+        padding: 0 0 10px 0;
+        margin: 0 0 0 11px;
+        max-width: 64%;
+    }
+    .frntSell .cnt-part h5 {
+        font-size: 18px;
+        font-weight: 400;
+        padding: 15px;
+        max-width: 64%;
+    }
+  }
+  
+  @media (min-width: 320px) and (max-width: 580px) {
+    
+  }

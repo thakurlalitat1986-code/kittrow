@@ -1,0 +1,83 @@
+.pe-5 {
+    padding-right: 155px!important;
+}
+.bdr-sec{
+	border-left: 1px solid #472F6C;
+	border-right: 1px solid #472F6C;
+}
+.row.pd-sec {
+    padding-top: 90px;
+}
+.one-buy h3 {
+    padding-left: 100px!important;
+    padding-right: 100px!important;
+}
+.one-buy p {
+    padding-left: 45px!important;
+    padding-right: 45px!important;
+}
+.one-buy {
+    padding: 40px 0;
+}
+.btn-buy{
+	text-align: center;
+	padding: 60px 0px;
+}
+.btn-buy button {
+    background: #FFAA2A;
+    color: #fff;
+    padding: 20px 55px;
+    border-radius: 50px;
+    border: navajowhite;
+    font-size: 17px;
+}
+.two-buy-sec h3 {
+    text-align: left;
+}
+.two-buy-sec p {
+    text-align: left;
+	padding: 0px;
+}
+.col-md-6.two-buy-sec.ot {
+    padding-right: 50px;
+    border-right: 1px solid #472F6C!important;
+    /* border-top: 1px solid #fff; */
+    
+}
+.ot p {
+    padding-left: 0px!important;
+}
+.tf p {
+    padding-left: 0px!important;
+}
+.col-md-6.two-buy-sec.tf {
+    padding-left: 50px;
+    /* border-top: none!important; */
+}
+.border-sec, .four {
+    border-top: 1px solid #472F6C!important;
+	
+}
+
+
+
+.faq-item {
+    margin: 10px 0;
+}
+
+.faq-question {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 0;
+    color: #fff;
+    border-bottom: 1px solid #472F6C;
+    font-size: 20px;
+}
+
+.faq-answer {
+    padding: 15px 0;
+    color: #ddd; /* Adjust color for better readability */
+    border-top: none;
+}

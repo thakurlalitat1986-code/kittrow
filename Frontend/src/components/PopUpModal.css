@@ -1,0 +1,172 @@
+button.btn.btn-link {
+  text-align: right;
+  text-decoration: none!important;
+  
+}
+button.close {
+  float: right;
+  font-size: 26px;
+}
+.frgt {
+  text-align: right;
+}
+.form-group {
+  margin-bottom: 20px;
+}
+
+/* 1-15-25 */
+
+.btn-log{
+	padding-top: 15px;
+    padding-bottom: 15px;
+}
+
+.clse-btn{
+	text-align:right;
+	padding:10px 0;
+}
+
+.clse-btn button {
+    text-align: right;
+    color: #f00;
+    font-size: 25px;
+    border: none;
+    background: none;
+}
+.log-bg{
+	background:rgba(33, 37, 41, 1);
+}
+
+.log-wrap {
+    width: 100%;
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.log-bg h1{
+	font-size:36px;
+	color:#fff;
+	padding:15px 20px;
+}
+.log-wrap .form-check-label{
+	font-size: 13px;
+    margin: 6px 0 0 0;
+}
+
+.log-wrap .form-check-label a{
+	text-decoration:underline;
+}
+.log-in-box {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  top: 15%;
+  transform: translate(0%, 0%);
+  overflow: auto;
+}
+/* signup form */
+.log-in-box2 {
+  max-width: 600px;
+  width: 100%;
+  margin: 0 auto;
+  background: #fff;
+  padding: 30px;
+  top: 15%;
+  transform: translate(0%, 0%);
+  overflow: auto;
+}
+
+.log-in-box h2{
+	font-size:32px;
+	font-weight:700;
+	padding:0 0 30px 0;
+	
+}
+
+.log-in-box.snup h2 {
+  font-size: 32px;
+  font-weight: 700;
+  padding: 10px 0px 30px 0px;
+}
+
+button#btns-frm {
+  padding: 15px;
+  color: #ffff;
+  font-size: 17px;
+  font-weight: 500;
+  border: none;
+}
+.log-wrap .form-check-label a {
+  padding: 5px;
+  text-decoration: none;
+}
+
+/* .logfrm {
+  background-color: #000;
+} */
+/* .lrd {
+  border-radius: 16px;
+} */
+.lrd button.close {
+  color: #ffff;
+}
+.logfrm .text-center {
+  text-align: center!important;
+   color: #ffff; 
+  
+}
+.alert.alert-danger.text-center {
+  color: #d33232;
+}
+.alert.alert-success.text-center {
+  color: #45bd45;
+}
+.form-control-login{
+  padding: 12px;
+  background: transparent;
+  border: 1px solid #ccc!important;
+border-radius: 0px!important;
+color: #fff;
+}
+.form-control-login::placeholder{
+  color: #fff;
+	font-size: 16px;
+}
+.form-control-login:focus{
+  color: #fff;
+	background-color: transparent;
+}
+button#btns-frm {
+  padding: 15px;
+  color: #333;
+  font-size: 17px;
+  font-weight: 500;
+
+border: none;
+}
+.txt-up {
+  color: #fff;
+  text-align: left;
+  font-size: 17px;
+  font-weight: 300;
+}
+.upd {
+  width: 90%;
+}
+.ReactModal__Overlay.ReactModal__Overlay--after-open {
+  background: #160e23 !important;
+}
+/* .logfrm {
+  background-color: #000;
+  color: #ffff;
+} */
+
+.ReactModal__Overlay.ReactModal__Overlay--after-open {
+  background: rgba(0, 0, 0, .80) !important;
+}
+input.form-control-login.w-100 {
+  color: #ffff!important;
+}

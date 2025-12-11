@@ -1,0 +1,75 @@
+#exch i.fa-thin .fa-arrows-up-down .swap-icon {
+    padding: 20px;
+    border: 1px solid #65558F;
+    background: #65558F;
+    color: #fff;
+    border-radius: 50%;
+    margin: 10px;
+    margin-bottom: 15px;
+
+}
+#exch .swap-icon {
+    font-size: 16px;
+    cursor: pointer;
+    margin: 0 10px;
+    color: #fff;
+}
+#exch .swapr-m {
+    display: flex;            /* Enable Flexbox */
+    justify-content: center;  /* Center horizontally */
+    align-items: center;      /* Center vertically */
+    height: 100%;             /* Ensure the parent div takes full height (adjust as needed) */
+    width: 100%;              /* Ensure the parent div takes full width (adjust as needed) */
+}
+#exch button#btns-frms {
+    padding: 20px;
+    color: #333333;
+    font-size: 17px;
+    font-weight: 500;
+  border-radius: 10px!important;
+  border: 1px solid #333333;
+  width: -webkit-fill-available;
+  margin-top: 10px;
+  }
+ 
+  
+  #exch input.Walletaddress.form-control {
+    color: #fff!important;
+    background-color: #333333;
+    border: none;
+}
+#exch input.Walletaddress::placeholder {
+    color: #fff;  /* Change to any color you'd like */
+}
+div#exch {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 10px;
+}
+div#exadmin p {
+    color: #000;
+}
+#excid span {
+    font-size: 15px;
+    color: #fff;
+    line-height: 12px;
+    font-weight: 300;
+}
+
+
+#exch .bnk-detail table td {
+    font-size: 12px;
+    margin-top: 4px;
+    padding: 10px 4px;
+    color: #fff;
+    background-color: transparent!important;
+}
+
+.bnk-detail table td {
+    font-size: 12px;
+    margin-top: 4px;
+    padding: 10px 4px;
+    color: #000;
+    background-color: #fff;
+}

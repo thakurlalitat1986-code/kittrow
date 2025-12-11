@@ -1,0 +1,566 @@
+
+
+#rfrl-main{
+  background: #fff;
+}
+p.ben {
+  font-size: 16px;
+  font-weight: 300;
+  margin-top: 16px;
+  margin-bottom: 16px;
+  color: #2b2b37;
+}
+input#referralLink {
+  width: 350px;
+  height: 44px;
+  color: #9696a5;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 20px;
+  background-color: #FAFAFD;
+  border: 1px solid #9696A5;
+  border-radius: 6px;
+}
+#ref-p button.btn.btn-primary {
+  background: #00c26f;
+  border: 1px solid #00c26f;
+  padding-top: 8px;
+  padding-bottom: 8px;
+  padding-left: 14px;
+  padding-right: 14px;
+}
+#ref-p .align-items-center {
+  align-items: flex-start!Important;
+}
+#ref-p button.btn.btn-secondary {
+  background: #27ae60;
+  height: 44px;
+  border: 1px solid #27ae60;
+}
+h2.market {
+  line-height: 48px;
+  font-size: 40px;
+}
+#ref-p .card-body {
+  padding: 46px;
+}
+#ref-p .mb-3 {
+  margin-bottom: 1rem!important;
+  margin-top: 24px;
+}
+#ref-p h5.card-title {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin: 0;
+}
+#ref-p p.card-text {
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin-top: 8px;
+}
+#butt .mb-3 {
+  text-align: left;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin-top: 56px;
+  margin-bottom:10px!Important;
+
+}
+#ref-p .socio {
+  margin-left: 30px;
+}
+#ref-p a.nav-link {
+  font-size: 23px;
+  color: #000000!Important;
+}
+#ref-p a.nav-link {
+  display: none;
+}
+#ref-p .sidebar h4 {
+  display: none;
+}
+.sidebar {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-right: 1px solid #dee2e6;
+}
+.main-content {
+    padding: 20px;
+}
+ 
+
+.succ img {
+  height: 300px;
+  width: 300px;
+  object-fit: cover;
+}
+h4 {
+  line-height: 2.3em;
+}
+.social-links {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  margin-top: 12px;
+}
+.how-to-get-paid {
+          background-color: #f8f9fa;
+          padding: 30px;
+          border-radius: 10px;
+          box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+          margin-top: 40px;
+      }
+
+      .how-to-get-paid .step-container {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+      }
+
+      .step-container .step {
+          text-align: center;
+          width:16%;
+      }
+
+      .how-to-get-paid .btn {
+          display: block;
+          margin-top: 20px;
+          width: 150px;
+          background-color: #27ae60;
+          color: white;
+          border: none;
+          border-radius: 5px;
+      }
+
+      .how-to-get-paid .btn:hover {
+  background-color: #27ae60;
+  color: #ffffff;
+}
+
+      .step-container .icon {
+          font-size: 40px;
+          color: #28a745;
+      }
+
+      .step-container .step-text {
+          margin-top: 10px;
+          font-size: 14px;
+          color: #495057;
+      }
+
+      .step-container .arrow {
+          font-size: 24px;
+          color: #6c757d;
+      }
+
+      .video-section {
+          margin-top: 40px;
+          padding-top: 20px;
+          padding-bottom:20px;
+          padding-left: 0px;
+      }
+
+      .video-section .video-title {
+          font-size: 24px;
+          font-weight: bold;
+      }
+
+      .video-section .video-description {
+          font-size: 16px;
+          color: #6c757d;
+          margin-bottom: 20px;
+      }
+
+      #ref-p .video-card {
+  margin-bottom: 20px;
+  height: 416px;
+}
+
+      .video-card iframe {
+          width: 100%;
+          height: 200px;
+          border-radius: 5px;
+      }
+
+      .video-card-body {
+          text-align: center;
+      }
+
+      .video-card-body .video-card-title {
+          font-size: 18px;
+          font-weight: bold;
+      }
+
+      .video-card-body .video-card-text {
+          font-size: 14px;
+          color: #6c757d;
+      }
+
+      .cont-form {
+  margin-top: 50px;
+  padding-right: 90px;
+  padding-left: 90px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  padding-bottom: 40px;
+  padding-top: 40px;
+}
+
+.cont-form h2 {
+  font-size: 40px;
+  margin-bottom: 20px;
+}
+.success-story p{
+  color: #2B2B37;
+}
+
+.cont-form p {
+  color: #2B2B37;
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+.cont-form button {
+  /* width: 100%; */
+  padding: 12px;
+  font-size: 16px;
+  margin-top: 20px;
+}
+.form-group {
+  margin-bottom: 15px;
+}
+div#my-5 {
+  padding-left: 0px;
+  padding-right: 0px;
+}
+
+.header-section.diversity {
+          background-color: #27ae60; /* Green background */
+          color: white; /* White text */
+          padding: 30px;
+      }
+
+      .flags-image {
+          width: 100%; /* Ensure the image spans the container */
+          display: block;
+      }
+
+      .content-wrapper {
+          display: flex;
+          flex-wrap: wrap; /* Ensures responsiveness */
+          align-items: center;
+          justify-content: space-between;
+      }
+
+      .diversity .text-content {
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.diversity .text-content h1 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+  width: 84%;
+}
+h2.video-title.text-center {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin: 56px 0 6px;
+  justify-self: left;
+}
+.video-section .video-description {
+  font-size: 16px;
+  color: #2b2b37;
+  margin-bottom: 24px;
+  justify-self: left;
+  font-weight: 400;
+  margin-top: 14px;
+}
+
+h4.sust {
+  font-weight: 400;
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin: 56px 0 24px;
+}
+      .text-content p {
+          font-size: 1rem;
+          margin-bottom: 0;
+      }
+
+      #butt .col-md-6 {
+      border: 1px solid #aeaeae;
+      border-radius: 5px;
+      padding: 20px;
+      position: relative;
+      margin-bottom:10px
+  }
+
+
+  #butt .flex-container {
+      display: flex;
+      gap: 20px;
+  }
+  #butt .flex-container .col-md-6 {
+  flex: 1;
+  align-content: center;
+}
+#butt button.btn.btn-success {
+  font-size:19px;
+  width: 100%;
+  background: #27ae60;
+}
+#butt .text-center {
+  text-align: left;
+}
+#butt .lead {
+  font-size: 16px;
+  font-weight: 400;
+  margin-bottom:20px;
+  text-align: left;
+  color:#2b2b37;
+  line-height:23px;
+}
+#butt .mb-3 {
+  text-align: left;
+}
+input#referralLink {
+  width: 308px;
+}
+/* new */
+.benefit-calculator {
+  /* padding: 20px; */
+  position: relative; /* Ensure the container is relative for absolute positioning of the arrow */
+}
+
+.benefit-calculator-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative; /* To position the arrow between the input and profit */
+}
+
+.benefit-input {
+  display: flex;
+  align-items: center;
+}
+
+.benefit-input-field {
+  padding: 18px;
+  font-size: 16px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  margin-right: 8px;
+}
+
+.benefit-label {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+  margin-left: 3px;
+}
+
+.benefit-profit {
+  display: flex;
+  align-items: center;
+}
+
+.profit-value {
+  font-size: 24px;
+  line-height: 32px;
+  letter-spacing: 0.4px;
+  color: #2B2B37;
+}
+
+.profit-icon {
+  margin-left: 8px;
+  width: 20px;
+  height: 20px;
+}
+
+.arrow-icon-container {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* This will center the arrow */
+}
+
+.arrow-icon {
+  width: 80%!important;
+  height: 30px!important;
+}
+.benefit-profit {
+  padding-right: 120px;
+}
+img.profit-iconrfl {
+  width: 26px;
+  height: 26px;
+  margin-left: 10px;
+}
+.benefit-title {
+  position: absolute;
+  font-size: 14px;
+  color: #2B2B37;
+  margin-bottom: 80px!important;
+}
+.benefit-profit-title {
+  position: absolute;
+  font-size: 14px;
+  color: #2B2B37;
+  padding-bottom: 44px!important; /* Space between the title and input */
+}
+.form-group.Rfr-frm label {
+  padding-bottom: 5px;
+}
+
+
+#rfrl-main h5 {
+  padding-bottom: 4px;
+}
+button.btn.btn-primary.btnrfr {
+  background: #00c26f;
+  border: #00c26f;
+}
+label.custom-selector__label {
+  font-size: 12px;
+  margin-top: 8px;
+  margin-bottom: 8px;
+}
+
+.bkl {
+  padding-left: 21px;
+  padding-bottom: 15px;
+}
+#ref-p .card {
+border: 1px solid #ccc!important;
+  
+}
+#ref-p .card-body{
+  padding: 46px;
+}
+.text-content.pkkp h1 {
+  padding-left: 23px;
+}
+
+#rfrl-main button.btn.btn-light.dropdown-toggle.w-100 {
+  border: 1px solid #ccc;
+}
+.field-part h5 {
+  text-align: justify;
+}
+.card-body.bnfcal h5 {
+  text-align: justify;
+  padding-left: 7px;
+}
+.card-body.bnfcal p {
+  text-align: justify;
+  padding-left: 7px;
+  margin-bottom: 18px;
+}
+div#cpy button {
+  margin-top: 2px;
+  margin-left: -150px;
+}
+/* modalcss */
+
+div#myfrfmdl .modal-content {
+  color: #000;
+  width: 600px;
+  /* background: #212529; */
+  border: none;
+  border-radius: 20px;
+}
+div#myfrfmdl h5.modal-title {
+  color: #000;
+  font-weight: 400;
+  padding-left: 25px;
+}
+div#myfrfmdl .modal-body p{
+  color: #000;
+}
+div#myfrfmdl {
+  width: 600px;
+  background: #fff!important;
+
+}
+
+
+div#myfrfmdl .modal-header {
+  border-bottom: 1px solid #ccc!important;
+ 
+}
+div#myfrfmdl .modal-header.rfhdr {
+  padding: 14px;
+}
+@media (min-width: 369px) and (max-width: 1000px) {
+  .success-story {
+  display: block;
+}
+#butt .flex-container {
+  display: contents;
+  gap: 20px;
+}
+#ref-p .container.cont-form {
+  padding-left: 50px;
+  padding-right: 50px;
+}
+}
+
+@media (min-width: 369px) and (max-width: 700px) {
+  .success-story {
+  display: block;
+}
+#butt .flex-container {
+  display: contents;
+  gap: 20px;
+}
+.benefit-calculator-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  flex-direction: column;
+  flex-wrap: nowrap;
+}
+.benefit-profit {
+  display: flex;
+  align-items: center;
+  margin-top: 78px;
+}
+.benefit-title {
+  position: absolute;
+  color: #2B2B37;
+  margin-left: -142px;
+  margin-top: -30px;
+  padding-left: -18px;
+}
+}
+
+@media (min-width: 320px) and (max-width: 580px) {
+  #ref-p .d-flex {
+  display: inline-block!Important;
+}
+#ref-p button.btn.btn-secondary {
+  margin-top: 10px;
+}
+#ref-p .container.cont-form {
+  padding-left: 50px;
+  padding-right: 50px;
+}
+}

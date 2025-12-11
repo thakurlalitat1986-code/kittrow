@@ -1,0 +1,151 @@
+/* Unique class names to avoid conflict with other components */
+
+  
+#upload-timer-container .profile-upload-card {
+    width: 36rem;
+    margin: 0 auto;
+    background-color: transparent;
+    border: 1px solid green; /* Green border with 1px width */
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow for better contrast */
+  }
+  
+  /* Circular countdown timer */
+  #upload-timer-container .countdown-circle {
+    width: 120px;
+    height: 120px;
+    border: 8px solid #0108f6; /* Red color for the circle */
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    font-size: 2em;
+    color: #0108f6;
+    position: relative;
+    background: conic-gradient(#0108f6 0% 100%, #f5f5f5 0% 100%);
+  }
+
+  #vcrd {
+    width: 30rem;
+    margin: 0 auto;
+    background-color: transparent!important;
+    border: 1px solid #ccc!important; 
+    border-radius: 15px !important;
+    padding: 30px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    margin-bottom: 15px!important;
+  }
+  
+  /* Countdown animation */
+  
+  #upload-timer-container .countdown-text {
+    position: absolute;
+    font-weight: bold;
+    color: white;
+    z-index: 2;
+  }
+  .sccss{
+    background-color: rgb(79, 150, 79)!important;
+  }
+  .dngr{
+    background-color: #cf4343ed!important;
+  }
+  .ttlr{
+    color: #fff!important;
+  }
+  /* #upload-timer-container .card {
+    background-color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  } */
+  
+  /* #upload-timer-container .card-body {
+    padding: 2rem;
+  } */
+  
+  #upload-timer-container .card-title {
+    font-size: 1.5rem;
+    color: #333;
+    font-weight: bold;
+  }
+  
+  #upload-timer-container .btn {
+    font-weight: bold;
+    border-radius: 50px;
+  }
+  
+  #upload-timer-container .btn-primary {
+    background-color: #0108f6;
+    border-color: #0108f6;
+  }
+  
+  #upload-timer-container .btn-primary:hover {
+    background-color: #0108f6;
+    border-color: #0108f6;
+  }
+  
+  #upload-timer-container .btn-success {
+    background-color: #28a745;
+    border-color: #28a745;
+  }
+  
+  #upload-timer-container .btn-success:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+  }
+  
+ /* General Styling for the Transaction Details */
+ #transaction-details .transaction-details {
+  font-family: Arial, sans-serif;
+  color: #fff; /* White text */
+}
+
+#transaction-details h6 {
+  color: #fff; /* White for the header */
+  margin-bottom: 15px; /* Space below the header */
+}
+
+/* Styling for the list */
+#transaction-details .list-group {
+  list-style: none;
+  padding: 0;
+  background: transparent; /* Transparent background */
+}
+
+#transaction-details .list-group-item {
+  background-color: transparent; /* Transparent background */
+  color: #fff; /* White text */
+  border: none; /* Remove default border */
+  padding: 10px;
+  font-size: 14px;
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Two columns: 1 for label, 2 for value */
+  align-items: center;
+  border-bottom: 1px solid #444; /* Light border for separation */
+}
+
+#transaction-details .list-group-item strong {
+  color: #fff; /* White for the label text */
+  justify-self: start; /* Align label to the left */
+}
+
+#transaction-details .list-group-item .value {
+  color: #fff; /* White for the value text */
+  text-align: left; /* Align value to the left */
+  justify-self: start; /* Align value to the left in the second column */
+  word-wrap: break-word; /* Handle long text gracefully */
+}
+
+#transaction-details .list-group-item:last-child {
+  border-bottom: none; /* Remove border from the last item */
+}
+
+
+  
+/*   
+  
+  div#contdowntm {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+} */

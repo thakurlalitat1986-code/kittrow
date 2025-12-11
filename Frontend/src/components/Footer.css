@@ -1,0 +1,176 @@
+footer{
+	background:#000;
+	padding:80px 0 40px 0;
+}
+footer a.dropdown-item:hover {
+    background:none;
+	text-decoration: none;
+}
+
+footer a {
+    text-decoration: none!important;
+}
+jdiv#jvLabelWrap {
+    margin-bottom: 20px;
+}
+footer h3{
+	font-size:21px;
+	font-weight:400;
+	color:#C0B9FF;
+	padding:0 0 15px 0;
+}
+
+footer .create-acc, footer .sig-nn{
+	display:block;
+	background:#fff;
+	color:#7132F5;
+	font-size:17px;
+	margin:0 0 15px 0;
+}
+
+footer .sig-nn{
+	background:#292929;
+	color:#fff;
+}
+
+
+footer .sig-nn:hover{
+	color:#fff;
+}
+
+footer ul.f-menu li{
+	font-size:14px;
+	padding:0 0 15px 0;
+}
+footer ul.f-menu li {
+	color:#fff;
+}
+footer ul.f-menu li:hover{
+	color:#C0B9FF;
+	text-decoration:underline;
+}
+h3.flt {
+    padding-left: 16px;
+}
+footer ul.f-menu li a{
+	color:#fff;
+}
+
+footer ul.f-menu li a:hover{
+	color:#C0B9FF;
+	text-decoration:underline;
+}
+
+ul.social-ico{
+	display:flex;
+}
+
+ul.social-ico li{
+	padding:5px 10px;
+}
+
+.copy-bar{
+	border-top:solid 1px #6554D6;
+	padding-top:30px;
+	margin-top:60px;
+	display:flex;
+}
+
+.copy-bar span{
+	font-size:12px;
+	font-weight:400;
+	color:#D4D0E4;
+}
+
+.copy-bar ul{
+	font-size:12px;
+	display:flex;
+}
+
+.copy-bar ul li{
+	padding:0 15px;
+}
+
+.copy-bar ul li a{
+	color:#D4D0E4;
+	font-weight:400;
+	text-decoration:underline;
+}
+
+.copy-bar ul li a:hover{
+	color:#fff;
+}
+
+ul.plan-btn{
+	display:flex;	
+}
+
+ul.plan-btn li{
+	
+}
+
+ul.plan-btn li a{
+	background:#000;
+	padding:5px 10px;
+	border-radius:5px;
+}
+
+.log-wrap{
+	/* position: absolute;
+    width: 100%;
+    height: 100%; */
+}
+
+/* .log-in-box{
+	max-width: 600px;
+    width: 100%;
+    margin: 0 auto;
+    background: #fff;
+    padding: 80px 40px;
+    
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.log-in-box h2{
+	font-size:32px;
+	font-weight:700;
+	padding:0 0 30px 0;
+	
+} */
+.f-p{
+	color:#5B8BFC;
+	font-size:12px;
+	text-decoration:underline;
+}
+
+.btn-full{
+	    display: block;
+    text-transform: uppercase;
+    width: 100%;
+    background: #5B8BFC;
+    color: #fff;
+	border:solid 1px #5B8BFC;
+}
+
+.spt-txt{
+	text-align:center;
+	font-size:13px;
+	padding-top:2vh;
+}
+
+.spt-txt a{
+	color:#5B8BFC;
+	text-decoration:underline;
+}
+
+.form-control-lg {
+    min-height: calc(1.5em +(1rem + 2px));
+    padding: 1rem 1rem;
+    font-size: 1rem;
+    border-radius: .3rem;
+}
+
+

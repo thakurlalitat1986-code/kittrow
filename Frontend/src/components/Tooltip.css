@@ -1,0 +1,35 @@
+.verify-m {
+    position: relative;
+    display: inline-block;
+    text-decoration: none;
+  }
+  
+  .tooltip-text {
+    visibility: hidden;
+    width: 260px;
+    background-color: #fff;
+    color: #000;
+    text-align: justify;
+    border-radius: 5px;
+    padding: 15px 15px;
+    position: absolute;
+    z-index: 1;
+    font-size: 12px;
+    top: 190%; /* Position the tooltip above the element */
+    left: 50%;
+    margin-left: -80px; /* Center the tooltip */
+    opacity: 0;
+    transition: opacity 0.3s;
+    box-shadow: #fff;
+  }
+  
+  .verify-m:hover .tooltip-text {
+    visibility: visible;
+    opacity: 1;
+  }
+  .abcd .form-label {
+    font-size: 14px;
+}
+.abcd input {
+    font-size: 12px;
+}

@@ -1,0 +1,214 @@
+.swap-icon {
+    font-size: 24px;
+    cursor: pointer;
+    margin: 0 10px;
+    color: #007BFF;
+}
+a.button.sig-orange.tmd {
+    border-radius: 5px;
+    margin-left: 9px;
+    padding: 22px;
+    background: #00c26f!important;
+}
+.swap-container {
+    display: flex;
+    align-items: center;
+}
+p.exchange-rate-text {
+    display: none!important;
+}
+a.button.sig-orange.tmd {
+    padding: 22px 22px;
+    border-radius: 5px;
+    margin-left: 9px;
+}
+.crypto-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 5px;
+}
+
+input.cryptoAmount.form-control, input.currencyAmount.form-control {
+    color: #fff!important;
+    margin-bottom: 0;
+}
+input.cryptoAmount.form-control::placeholder ,input.currencyAmount.form-control::placeholder {
+    color: #fff!important;
+    margin-bottom: 0;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered {
+    display: flex;
+    align-items: center;
+}
+.select2-container--default .select2-selection--single .select2-selection__rendered img {
+    margin-right: 5px;
+}
+
+.form-row {
+display: -ms-flexbox;
+display: flex;
+-ms-flex-wrap: wrap;
+flex-wrap: nowrap;
+margin-right: -5px;
+margin-left: -5px;
+}
+input.cryptoAmount.form-control, input.currencyAmount.form-control {
+border: 0;
+border-color: transparent;
+box-shadow: 0!important;
+background: transparent;
+}
+span.select2-selection.select2-selection--single {
+border: 0;
+text-align: right;
+margin-left: auto;
+width: fit-content;
+}
+.css-115sz6c-indicatorContainer{
+    background-color: red!important;
+}
+/* .cryptoContainer.swap-container.col-auto, .currencyContainer.swap-container.col-auto {
+border: 1px solid #fff;
+border-radius: 5px;
+padding: 10px;
+} */
+.css-13cymwt-control {
+    width: 150px;
+    font-size: 10px;
+    background: transparent;
+    color: #fff!important;
+}
+.swap-container {
+flex: 1;
+}
+
+.css-1577xv1-control {
+    background-color: #2a2a2a!important;
+    border: none!important;
+}
+.css-1erf0my-control {
+    -webkit-align-items: center;
+    -webkit-box-align: center;
+    -ms-flex-align: center;
+    align-items: center;
+    cursor: default;
+    display: -webkit-box;
+    display: -webkit-flex;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    -ms-flex-wrap: wrap;
+    flex-wrap: wrap;
+    -webkit-box-pack: justify;
+    -webkit-justify-content: space-between;
+    justify-content: space-between;
+    min-height: 38px;
+    outline: 0!important;
+    position: relative;
+    -webkit-transition: all 100ms;
+    transition: all 100ms;
+    background-color: #2a2a2a!important;
+    border-color: #2a2a2a!important;
+    /* border-radius: 4px;
+    border-style: solid;
+    border-width: 1px; */
+    box-shadow: 0 0 0 1px #2a2a2a!important;
+    box-sizing: border-box;
+     min-width: 90px;
+}
+.exchange {
+    padding-bottom: 18vh;
+}
+i.fas.fa-exchange-alt.swap-icon {
+padding: 20px;
+border: 1px solid #65558F;
+background: #65558F;
+color: #fff;
+border-radius: 50%;
+}
+.css-13cymwt-control {
+    background: transparent!important;
+    border: none!important;
+    width: 80px!important;
+}
+
+.n-input::-webkit-inner-spin-button,
+.n-input::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.n-input {
+    -moz-appearance: textfield; /* For Firefox */
+}
+.n-input:focus {
+    outline: none; /* Removes the default focus outline */
+}
+.n-input {
+    background-color: #160E23;
+    outline: none; /* Removes the default focus outline */
+}
+#bsll .css-b62m3t-container {
+    position: relative;
+    box-sizing: border-box;
+    padding-top: 0px!important;
+}
+.css-1577xv1-control {
+    font-size: 0px;
+}
+.css-1577xv1-control:focus {
+    font-size: 0px; 
+}
+/* Adding focus styles */
+.css-hlgwow:focus {
+    outline: none; /* Remove default outline */
+    border: 2px solid #4A90E2; /* Add custom border on focus */
+    box-shadow: 0 0 10px rgba(74, 144, 226, 0.6); /* Add a shadow for focus effect */
+}
+
+.css-1qrxvr1-singleValue {
+    grid-area: 1 / 1 / 2 / 3;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    color: #2a2a2a!important;
+    margin-left: 2px;
+    margin-right: 2px;
+    box-sizing: border-box;
+}
+
+/* mobile */
+@media (min-width: 450px) and (max-width: 620px) {
+    i.fas.fa-exchange-alt.swap-icon {
+         padding: none; 
+        border: none;
+        background: none; 
+         border-radius: none; 
+    }
+}
+@media (min-width: 320px) and (max-width: 1000px) {
+    i.fas.fa-exchange-alt.swap-icon::before {
+        background: #65558F;
+        padding: 10px;
+        margin-bottom: 3px;
+        margin-top: 3px;
+        border-radius: 50%;
+        margin-left: 148px;
+    }
+    i.fas.fa-exchange-alt.swap-icon {
+        padding: none; 
+       border: none;
+       background: none; 
+        border-radius: none; 
+   }
+   i.fas.fa-exchange-alt.swap-icon::before {
+    background: #65558F;
+    padding: 10px;
+    margin-bottom: 3px;
+    margin-top: 3px;
+    border-radius: 50%;
+    margin-left: 148px;
+}
+}

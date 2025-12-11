@@ -1,0 +1,210 @@
+.dashboard-exchange {
+    max-width: 600px;
+    /* margin: 20px auto;
+    padding: 20px; */
+    width: 100%;
+  
+}
+
+.dashboard-title {
+    text-align: center;
+    color: #fff; /* White text */
+    margin-bottom: 20px;
+}
+
+.dashboard-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs */
+}
+
+.swap-container {
+    display: flex;
+    align-items: center;
+    border: 1px solid #444; /* Subtle border */
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #2a2a2a; /* Darker background for inputs */
+}
+
+input::placeholder {
+    color: #bbb; /* Light placeholder text */
+}
+
+.dashboard-exchange .swap-button {
+    border-radius: 50%;
+    padding: 10px;
+    /* padding-left: 30px;
+    padding-right: 30px; */
+    width: fit-content;
+    background-color: #38c655; /* Green background */
+    color: #fff; /* White text */
+    border: none;
+    /* font-size: 24px; */
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin: auto;
+}
+
+.swap-button:hover {
+    background-color: #009f57; /* Darker green on hover */
+}
+
+.dashboard-exchange .confirm-button {
+    padding: 12px;
+    color: #333; /* White text */
+    font-size: 16px;
+    font-weight: 500;
+    border-radius: 8px;
+    border: none;
+    background-color: #fff; /* Blue button */
+    transition: background-color 0.3s;
+    padding: 20px 0px;
+}
+
+.confirm-button:hover {
+    background-color: #004494; /* Darker blue on hover */
+   color: #fff;
+
+}
+
+.cryptoSelect,
+.countryCurrency {
+    background-color: #333; /* Dark dropdown */
+    color: #fff; /* White text */
+}
+
+.cryptoSelect .select2-selection,
+.countryCurrency .select2-selection {
+    border: none; /* No border */
+    border-radius: 5px; /* Rounded corners */
+}
+
+.cryptoSelect .select2-selection__rendered,
+.countryCurrency .select2-selection__rendered {
+    display: flex;
+    align-items: center;
+}
+
+.cryptoSelect .select2-selection__rendered img,
+.countryCurrency .select2-selection__rendered img {
+    margin-right: 5px;
+}
+
+.dashboard-exchange .arrow {
+    font-size: 16px;
+    color: #ffff; /* Green arrow */
+}
+
+
+
+/* 2dec */
+.cryptoContainer.swap-container.dsb {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc; /* Subtle border */
+    border-radius: 8px;
+    padding: 10px 10px!important;
+    color: #000;
+    background: #f5f5f5 !important;
+}
+.currencyContainer.swap-container.dsb {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc; /* Subtle border */
+    border-radius: 8px;
+    padding: 10px 10px!important;
+    color: #000;
+    background: #f5f5f5 !important;
+}
+.exchngext .dsbb {
+    display: flex;
+    align-items: center;
+    border: 1px solid #ccc; /* Subtle border */
+    border-radius: 8px;
+    padding: 1px 10px!important;
+    color: #000;
+    background: #f5f5f5 !important; /* Darker background for inputs */
+}
+.exchngext .dsp {
+    flex: 1;
+    background-color: transparent; /* Dark input field */
+    
+    border: #ccc;
+    border-radius: 5px;
+    padding: 10px;
+    margin-right: 10px;
+}
+
+.exchngext input::placeholder {
+    color: #0000; /* Light placeholder text */
+}
+.exchngext .dashboard-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between inputs */
+    background: #effbf8!important;
+}
+.exchngext .css-13cymwt-control {
+    background: #f5f5f5!important;
+    border-radius: 0!important;;
+    border-left: 1 px solid#ccc;
+}
+
+.cryptoAmount {
+    -moz-appearance: textfield; /* For Firefox */
+    -webkit-appearance: none; /* For Safari and Chrome */
+    appearance: none; /* Standard property */
+  }
+  
+  .cryptoAmount::-webkit-inner-spin-button,
+  .cryptoAmount::-webkit-outer-spin-button {
+    -webkit-appearance: none; /* For Safari and Chrome */
+    margin: 0; /* Removes default margin */
+  }
+  
+  input.walletAddress {
+    
+    height: 52px;
+    margin: 0px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    color: #000;
+}
+input:focus-visible {
+    border-color: #ccc;
+    outline: none; /* Ensures no additional outline is applied by the browser */
+}
+.exchngext input.fm-cntl {
+    border: solid 1px #ccc;
+    background: hsl(0, 0%, 96%);
+    border-radius: 5px;
+    padding: 15px 10px;
+    display: block;
+    width: 100%;
+}
+.exchngext .dsp {
+    border-right: 1px solid #ccc; /* Border only on the right */
+    border-radius: 0px;
+}
+.exchngext input.fm-cntl {
+    border: solid 1px #ccc;
+    background: #f5f5f5;
+    border-radius: 5px;
+    padding: 19px 10px;
+    display: block;
+    width: 100%;
+}
+input.fm-cntl::placeholder {
+    color: #ccc;
+}
+
+.exchngext .css-hlgwow{ 
+    padding: 2px 0px!important;
+}
+.exchngext .css-1u9des2-indicatorSeparator{
+    margin-top: 0px!important;
+    margin-bottom: 0px!important;
+}
+
+
